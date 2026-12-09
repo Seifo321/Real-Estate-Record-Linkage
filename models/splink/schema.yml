@@ -1,0 +1,48 @@
+version: 2
+
+models:
+  - name: dbusa_data
+    columns:
+      - name: property_id
+        tests:
+          - not_null
+          - unique
+
+  - name: reonomy_data
+    columns:
+      - name: property_id
+        tests:
+          - not_null
+          - unique
+
+  - name: false_positive
+    columns:
+      - name: match_probability
+        tests:
+          - not_null
+      - name: gamma_street
+        tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1, 2]
+      - name: gamma_zip_code
+        tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+
+  - name: false_negative
+    columns:
+      - name: match_probability
+        tests:
+          - not_null
+      - name: gamma_street
+        tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1, 2]
+      - name: gamma_zip_code
+        tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]

@@ -1,0 +1,135 @@
+version: 2
+
+models:
+  - name: company
+    description: "Distinct company names from the dbusa source, with an MD5 hash of the cleaned company name as id."
+    columns:
+      - name: id
+        description: "MD5 hash of the cleaned company name."
+        tests:
+          - not_null
+          - unique
+      - name: name
+        description: "The lowered version of company name."
+        tests:
+          - not_null
+          - unique
+
+  - name: property
+    description: "Links each property identifier to its normalized address."
+    columns:
+      - name: id
+        description: "Property identifier derived from the normalized address."
+        tests:
+          - not_null
+          - unique
+      - name: address_id
+        description: "Foreign key to address.id. Multiple properties may share an address."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('address')
+                field: id
+
+  - name: address
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: state_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('state')
+                field: id
+      - name: city_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('city')
+                field: id
+      - name: zip_code_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('zip_code')
+                field: id
+
+  - name: city
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: state_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('state')
+                field: id
+
+  - name: state
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: abbreviation
+        tests:
+          - not_null
+          - unique
+      - name: name
+        tests:
+          - not_null
+          - unique
+
+  - name: zip_code
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: city_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('city')
+                field: id
+      - name: state_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('state')
+                field: id
+
+  - name: stakeholder
+    description: "Links properties to companies, with the type of relationship (e.g. tenant)."
+    columns:
+      - name: id
+        description: "MD5 hash of company_id and property_id."
+        tests:
+          - not_null
+          - unique
+      - name: company_id
+        description: "Foreign key to company.id."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('company')
+                field: id
+      - name: property_id
+        description: "Foreign key to property.id."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('property')
+                field: id
+      - name: relationship
+        description: "How the company relates to the property (tenant, owner)."

@@ -1,0 +1,197 @@
+version: 2
+
+models:
+
+
+
+
+
+  - name: stakeholder_r
+    description: "Links properties to companies, with the type of relationship )."
+    columns:
+      - name: id
+        description: "MD5 hash of stakeholder and property attributes."
+        tests:
+          - not_null
+          - unique
+      - name: owner_id
+        description: "Owner foreign key; populated for owner relationships."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('owner')
+                field: id
+      - name: tenant_id
+        description: "Tenant foreign key; populated for tenant relationships."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('tenant')
+                field: id
+      - name: property_id
+        description: "Foreign key to property.id."
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('property_r')
+                field: id
+      - name: relationship
+        description: "How the company relates to the property (tenant, owner)."
+  - name: property_r
+    columns :
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: address_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('address_r')
+                field: id
+
+
+  - name: address_r
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: state_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('state_r')
+                field: id
+      - name: city_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('city_r')
+                field: id
+      - name: zip_code_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('zip_code_r')
+                field: id
+
+  - name: city_r
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: state_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('state_r')
+                field: id
+
+  - name: state_r
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: abbreviation
+        tests:
+          - not_null
+          - unique
+
+  - name: zip_code_r
+    columns:
+      - name: id
+        tests:
+          - not_null
+          - unique
+      - name: city_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('city_r')
+                field: id
+      - name: state_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('state_r')
+                field: id
+
+  - name: owner
+    description: "A company that owns a property."
+    columns:
+      - name: id
+        description: "MD5 hash of the company name and address."
+        tests:
+          - not_null
+          - unique
+      - name: name
+        description: "The name of the company."
+        tests:
+          - not_null
+      - name: address_id
+        description: "Foreign key to address_r.id."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('address_r')
+                field: id
+  - name: tenant
+    description: "A company that rents a property."
+    columns:
+      - name: id
+        description: "MD5 hash of the company name and address."
+        tests:
+          - not_null
+          - unique
+      - name: name
+        description: "The name of the company."
+        tests:
+          - not_null
+      - name: address_id
+        description: "Foreign key to address_r.id."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('address_r')
+                field: id
+  - name: owner_address
+    description: "The address of the owner company."
+    columns:
+      - name: id
+        description: "MD5 hash of the address components."
+        tests:
+          - not_null
+          - unique
+      - name: street_address
+        description: "The street address of the owner company."
+        tests:
+          - not_null
+      - name: city_id
+        description: "Foreign key to city_r.id."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('city_r')
+                field: id
+      - name: state_id
+        description: "Foreign key to state_r.id."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('state_r')
+                field: id
+      - name: zip_code_id
+        description: "Foreign key to zip_code_r.id."
+        tests:
+          - relationships:
+              arguments:
+                to: ref('zip_code_r')
+                field: id

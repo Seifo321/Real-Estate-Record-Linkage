@@ -1,0 +1,22 @@
+# dbt-generated files
+/target/
+/dbt_packages/
+/dbt_internal_packages/
+/logs/
+
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+profiles.yml
+
+# Local source data and result exports
+*.csv
+*.parquet
+*.duckdb
+*.db
+match_weights.html
+
+# Python and notebook artifacts
+__pycache__/
+.ipynb_checkpoints/

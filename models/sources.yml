@@ -1,0 +1,49 @@
+version: 2
+sources:
+  - name: public
+    description: "Source database containing raw company data."
+    tables:
+      - name: dbusa
+        columns:
+          - name: company_name
+            description: "The name of the company."
+          - name: address
+            description: "The street address of the company."
+          - name: city
+            description: "The city where the company is located."
+          - name: state
+            description: "The state where the company is located."
+          - name: zip_code
+            description: "The postal code for the company's address."
+          - name: property_id
+            description: "Unique identifier for the property associated with the company."
+            tests:
+              - not_null
+              - unique
+          - name: dbusa_id
+            description: "Unique identifier for the tenant company."
+            tests:
+              - not_null
+              - unique
+      - name: reonomy
+        columns:
+          - name: record
+            description: "Raw Reonomy property payload in JSONB format."
+            tests:
+              - not_null
+      - name: match
+        columns:
+          - name: match_probability
+            tests:
+              - not_null
+      - name: match_splink
+        description: "Splink candidate pairs and comparison levels for review."
+        columns:
+          - name: match_probability
+            tests:
+              - not_null
+      - name: match_v1
+        columns:
+          - name: match_probability
+            tests:
+              - not_null
