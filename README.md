@@ -1,4 +1,4 @@
-# Zeustra dbt and Splink project
+# Zeustra Transformation and Record Linkage Task
 
 This repository contains the dbt models used to prepare DBUSA and Reonomy property/company data, plus the Splink property-linkage notebook.
 
