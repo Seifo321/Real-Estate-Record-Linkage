@@ -1,6 +1,5 @@
 # Zeustra Transformation and Record Linkage Task
-
-This repository contains the dbt models used to prepare DBUSA and Reonomy property/company data, plus the Splink property-linkage notebook.
+An ELT pipeline Task with intensive transformation work on U.S real estates for Zeustra Platform Using DBT For Modleing data that come from multiple data sources such as Dbusa (csv file) and Reonomy (api response), Then Loading the data in Postgresql. In Addition to performing Record Linkage using **Splink** (Probabilistic Record Linkage framework) 
 
 ## Repository contents
 
