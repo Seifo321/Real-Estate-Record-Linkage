@@ -8,12 +8,10 @@
 
 
 
-select * from {{ source('public', 'match_splink') }}
+select * from {{ source('public', 'match_v1') }}
 
-where
-match_probability < 0.75
- and gamma_street =3
- and gamma_zip_code = 1
+where match_probability < 0.96
+and gamma_latitude_longitude = 2
 
 
 

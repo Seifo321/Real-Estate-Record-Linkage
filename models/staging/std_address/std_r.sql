@@ -7,15 +7,20 @@
     )
 }}
 
-with src as (
-    select distinct address, city, state, zip_code, longitude::double precision,
-    latitude::double precision
-    from {{ source('public', 'dbusa') }}
+WITH src AS (
+    SELECT DISTINCT
+        record->>'address_line1' AS street_address,
+        record->>'city' AS city,
+        record->>'state' AS state,
+        record->>'zip5' AS zip_code,
+        (record -> 'location'->>'lon')::double precision AS longitude,
+        (record -> 'location'->>'lat')::double precision AS latitude
+    FROM {{ source('public', 'reonomy') }}
 ),
 
-std_a as (
-    select
-        address,
+std AS (
+    SELECT
+        street_address,
         city,
         state,
         zip_code,
@@ -25,14 +30,14 @@ std_a as (
             'us_lex', 'us_gaz', 'us_rules',
             address,
             concat(city, ', ', state, ', ', zip_code)
-        ) as s
-    from src
+        ) AS s
+    FROM src
 )
 
-select
-  md5(concat(
-    address, ', ', city, ', ', state, ' ', zip_code, ', ',
-    longitude, ', ', latitude
+SELECT
+    md5(concat(
+        address, ', ', city, ', ', state, ' ', zip_code, ', ',
+        longitude, ', ', latitude
     ))::uuid AS address_id,
     address,
     city,
@@ -48,5 +53,5 @@ select
         ),
         (s).city,
         concat_ws(' ', (s).state, (s).postcode)
-    ) as standardize_address
-from std_a
+    ) AS standardize_address
+FROM std

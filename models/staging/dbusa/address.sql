@@ -16,21 +16,21 @@
 
 
 SELECT
-	sd.address_id AS id,
-	sd.address AS street_address,
+	std.address_id AS id,
+	std.street_address AS street_address,
 	s.id AS state_id,
 	c.id AS city_id,
 	z.id AS zip_code_id,
-	concat(sd.address, ', ', sd.city, ', ', sd.state, ' ', sd.zip_code) AS full_address,
-	sd.standardize_address,
-	sd.latitude,
-	sd.longitude
-FROM {{ ref('std') }} AS sd
-JOIN {{ ref('state') }} AS s
-	ON s.abbreviation = sd.state
-JOIN {{ ref('city') }} AS c
-	ON c.state_id = s.id
-	AND c.name = sd.city
+	std.full_address,
+	std.standardize_address,
+	std.latitude,
+	std.longitude
+from {{ ref('standard_address') }} std
+join {{ ref('state') }} s
+	on s.abbreviation = std.state_code
+join {{ ref('city') }} c
+	on c.name = coalesce(std.city, upper(trim(std.raw_city)))
+	and c.state_id = s.id
 JOIN {{ ref('zip_code') }} AS z
 	ON z.city_id = c.id
-	AND z.zip_code = sd.zip_code
+	AND z.zip_code = coalesce(std.zip_code, std.raw_zip_code)

@@ -7,19 +7,27 @@
 )}}
 
 
+with zip_codes as (
+    select
+        coalesce(std.zip_code, upper(trim(std.raw_zip_code))) as zip_code,
+        c.id as city_id,
+        s.id as state_id
+    from {{ ref('standard_address') }} std
+    join {{ ref('state') }} s
+      on s.abbreviation = std.state_code
+    join {{ ref('city') }} c
+      on c.name = coalesce(std.city, upper(trim(std.raw_city)))
+      and c.state_id = s.id
+)
+
 select distinct
-       md5(concat(d.zip_code, ', ', d.city, ', ', d.state))::uuid as id,
-       d.zip_code,
-       c.id as city_id,
-       s.id as state_id
+    md5(concat(zip_code, ', ', city_id, ', ', state_id))::uuid as id,
+    zip_code,
+    city_id,
+    state_id
+from zip_codes
 
-from {{ source('public', 'dbusa') }} d
-inner join {{ ref('state') }} s
-on d.state = s.abbreviation
 
-inner join {{ ref('city') }} c
-on c.state_id = s.id
-and c.name = d.city
 
 
 

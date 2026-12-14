@@ -4,10 +4,10 @@
 
 select
         distinct
-		md5(lower(company_name))::uuid as id,
-		lower(company_name) as name
+		md5(company_name_clean)::uuid as id,
+		company_name_clean as name
 
-from  {{source('public','dbusa')}}
+from  {{ref('stg_dbusa')}}
 
 
 

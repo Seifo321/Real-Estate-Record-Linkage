@@ -8,14 +8,20 @@
     )
 }}
 
-select distinct
-		md5(concat(d.city, ', ', d.state))::uuid as id,
-       d.city as name,
-       s.id  as state_id
-from {{ source('public', 'dbusa') }} d
-join {{ ref('state') }} s
-  on s.abbreviation = d.state
+with cities as (
+    select
+        coalesce(std.city, upper(trim(std.raw_city))) as name,
+        s.id as state_id
+    from {{ ref('standard_address') }} std
+    join {{ ref('state') }} s
+      on s.abbreviation = std.state_code
+)
 
+select distinct
+    md5(concat(name, ', ', state_id))::uuid as id,
+    name,
+    state_id
+from cities
 
 
 
