@@ -23,7 +23,7 @@ WITH stakeholder_rows AS (
         d.year_founded,
         d.last_modified_at
 
-    FROM {{ ref('stg_dbusa') }} AS d
+    FROM {{ ref('stg_dbusa_tenants') }} AS d
     JOIN {{ ref('company') }} AS c
       ON c.name = d.company_name_clean
     JOIN {{ref('property')}} AS p

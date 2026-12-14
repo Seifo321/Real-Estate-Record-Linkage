@@ -25,7 +25,7 @@ SELECT
 	std.standardize_address,
 	std.latitude,
 	std.longitude
-from {{ ref('standard_address') }} std
+from {{ ref('stg_dbusa_address') }} std
 join {{ ref('state') }} s
 	on s.abbreviation = std.state_code
 join {{ ref('city') }} c

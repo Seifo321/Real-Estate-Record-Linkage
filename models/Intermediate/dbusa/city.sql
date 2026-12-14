@@ -12,7 +12,7 @@ with cities as (
     select
         coalesce(std.city, upper(trim(std.raw_city))) as name,
         s.id as state_id
-    from {{ ref('standard_address') }} std
+    from {{ ref('stg_dbusa_address') }} std
     join {{ ref('state') }} s
       on s.abbreviation = std.state_code
 )

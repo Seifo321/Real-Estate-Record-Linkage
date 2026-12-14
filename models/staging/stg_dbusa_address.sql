@@ -15,7 +15,7 @@ with src as (
         zip_code,
         longitude,
         latitude
-    from {{ ref('stg_dbusa') }}
+    from {{ ref('stg_dbusa_tenants') }}
     order by street_address, city, state_code, zip_code, last_modified_at desc
 ),
 

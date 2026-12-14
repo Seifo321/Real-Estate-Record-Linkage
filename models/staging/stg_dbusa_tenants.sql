@@ -1,6 +1,9 @@
 {{ config(materialized='view') }}
 
 select
+    company_name,
+    lower(trim(company_name))                   as company_name_clean,
+    company_name_2                              as alternative_name,
     address                                     as street_address,
     city,
     state                                       as state_code,
@@ -8,9 +11,6 @@ select
     longitude::double precision                 as longitude,
     latitude::double precision                  as latitude,
 
-    company_name,
-    lower(trim(company_name))                   as company_name_clean,
-    company_name_2                              as alternative_name,
 
     sales,
     sales_volume::numeric                       as sales_volume,

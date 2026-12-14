@@ -12,7 +12,7 @@ with zip_codes as (
         coalesce(std.zip_code, upper(trim(std.raw_zip_code))) as zip_code,
         c.id as city_id,
         s.id as state_id
-    from {{ ref('standard_address') }} std
+    from {{ ref('stg_dbusa_address') }} std
     join {{ ref('state') }} s
       on s.abbreviation = std.state_code
     join {{ ref('city') }} c

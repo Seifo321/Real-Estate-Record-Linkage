@@ -20,4 +20,4 @@ SELECT
         UPPER(coalesce(std.zip_code, trim(std.raw_zip_code))) as zip_code,
         longitude::double precision AS longitude,
         latitude::double precision AS latitude
-FROM {{ ref('standard_address') }} std
+FROM {{ ref('stg_dbusa_address') }} std
