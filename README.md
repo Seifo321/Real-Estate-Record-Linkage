@@ -12,7 +12,21 @@ An ELT pipeline Task with intensive Transformation work on U.S real estates for 
 
 ## Data and credentials
 
-Raw source data, match exports, API responses, and database credentials are not included. Supply the source tables locally before running the models:
+Raw source data, match exports, API responses, and database credentials are not included. Supply the source tables locally before running the 
+
+Download both sources from Google Drive:
+
+[Dbusa and Reonomy source data](https://drive.google.com/drive/folders/1DnuTW68_zYti_UVlBj5IEI5U5JLxnTI6?usp=sharing)
+
+- `dbusa_data.csv`: Dbusa property data (CSV file)
+- `reonomy_data.csv`: Reonomy API responses (the JSON payload stored in csv) 
+
+Place the downloaded files in a `data sources/` folder inside `Zeustra_dbt/` (this folder is git-ignored), then run the ingestion notebook.
+
+
+
+
+models:
 
 - `public.dbusa`: DBUSA source records expected by `models/sources.yml`.
 - `public.reonomy`: Reonomy records with the `record` JSONB payload expected by the Reonomy models.
