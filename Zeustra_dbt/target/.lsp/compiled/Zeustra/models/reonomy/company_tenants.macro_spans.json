@@ -1,0 +1,83 @@
+{
+  "macro_spans": [
+    {
+      "macro_span": {
+        "start": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        },
+        "stop": {
+          "line": 4,
+          "col": 5,
+          "index": 104
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        },
+        "stop": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 14,
+          "col": 6,
+          "index": 238
+        },
+        "stop": {
+          "line": 14,
+          "col": 36,
+          "index": 268
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 11,
+          "col": 6,
+          "index": 134
+        },
+        "stop": {
+          "line": 11,
+          "col": 34,
+          "index": 162
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 22,
+          "col": 6,
+          "index": 510
+        },
+        "stop": {
+          "line": 22,
+          "col": 36,
+          "index": 540
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 19,
+          "col": 6,
+          "index": 404
+        },
+        "stop": {
+          "line": 19,
+          "col": 34,
+          "index": 432
+        }
+      }
+    }
+  ],
+  "reclassify_spans": []
+}

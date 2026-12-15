@@ -1,0 +1,51 @@
+{
+    "path_count": 165,
+    "parsed_path_count": 165,
+    "static_analysis_path_count": 27,
+    "static_analysis_parsed_path_count": 3,
+    "is_partial_parse_enabled": false,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 5.371199799999999,
+    "load_macros_elapsed": 5.748044899999968,
+    "parse_project_elapsed": 6.855854700000009,
+    "patch_sources_elapsed": 0.18522889999997005,
+    "process_manifest_elapsed": 0.23666960000002746,
+    "load_all_elapsed": 19.02316129999997,
+    "projects": [
+        {
+            "project_name": "Zeustra",
+            "elapsed": 6.8392026000000214,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 3.1042082000000164,
+                    "parsed_path_count": 27
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 3.7287915000000567,
+                    "parsed_path_count": 4
+                }
+            ],
+            "parsed_path_count": 31
+        },
+        {
+            "project_name": "dbt_postgres",
+            "elapsed": 0.008285199999932047,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0.007800999999972191,
+            "parsers": [
+                {
+                    "parser": "doc",
+                    "elapsed": 0.0013165999999955602,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        }
+    ]
+}

@@ -3,7 +3,7 @@
 /dbt_packages/
 /dbt_internal_packages/
 /logs/
-
+data_sources/
 # Local credentials and settings
 .env
 .env.*

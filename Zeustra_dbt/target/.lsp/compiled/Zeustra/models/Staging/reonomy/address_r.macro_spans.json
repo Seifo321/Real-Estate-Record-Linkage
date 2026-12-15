@@ -1,0 +1,135 @@
+{
+  "macro_spans": [
+    {
+      "macro_span": {
+        "start": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        },
+        "stop": {
+          "line": 11,
+          "col": 3,
+          "index": 556
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        },
+        "stop": {
+          "line": 1,
+          "col": 1,
+          "index": 0
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 23,
+          "col": 6,
+          "index": 860
+        },
+        "stop": {
+          "line": 23,
+          "col": 24,
+          "index": 878
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 13,
+          "col": 6,
+          "index": 304
+        },
+        "stop": {
+          "line": 13,
+          "col": 32,
+          "index": 330
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 24,
+          "col": 11,
+          "index": 896
+        },
+        "stop": {
+          "line": 24,
+          "col": 31,
+          "index": 916
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 14,
+          "col": 11,
+          "index": 348
+        },
+        "stop": {
+          "line": 14,
+          "col": 39,
+          "index": 376
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 26,
+          "col": 11,
+          "index": 965
+        },
+        "stop": {
+          "line": 26,
+          "col": 30,
+          "index": 984
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 16,
+          "col": 11,
+          "index": 425
+        },
+        "stop": {
+          "line": 16,
+          "col": 38,
+          "index": 452
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 29,
+          "col": 11,
+          "index": 1048
+        },
+        "stop": {
+          "line": 29,
+          "col": 34,
+          "index": 1071
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 19,
+          "col": 11,
+          "index": 516
+        },
+        "stop": {
+          "line": 19,
+          "col": 42,
+          "index": 547
+        }
+      }
+    }
+  ],
+  "reclassify_spans": []
+}
