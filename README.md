@@ -1,5 +1,5 @@
 # Zeustra Transformation and Record Linkage Task
-An ELT pipeline Task with intensive transformation work on U.S real estates for Zeustra Platform Using DBT For Modleing data that come from multiple data sources such as Dbusa (csv file) and Reonomy (api response), Then Loading the data in Postgresql. In Addition to performing Record Linkage using **Splink** (Probabilistic Record Linkage framework) 
+An ELT pipeline Task with intensive Transformation work on U.S real estates for Zeustra Platform Using DBT For Modleing data that come from multiple data sources such as Dbusa (csv file) and Reonomy (api response), Then Loading the data in Postgresql. In Addition to performing Record Linkage using **Splink** (Probabilistic Record Linkage framework)
 
 ## Repository contents
 
