@@ -1,6 +1,5 @@
-# Zeustra dbt and Splink project
-
-This repository contains the dbt models used to prepare DBUSA and Reonomy property/company data, plus the Splink property-linkage notebook.
+# Zeustra Transformation and Record Linkage Task
+An ELT pipeline Task with intensive Transformation work on U.S real estates for Zeustra Platform Using DBT For Modleing data that come from multiple data sources such as Dbusa (csv file) and Reonomy (api response), Then Loading the data in Postgresql. In Addition to performing Record Linkage using **Splink** (Probabilistic Record Linkage framework)
 
 ## Repository contents
 
@@ -17,7 +16,7 @@ Raw source data, match exports, API responses, and database credentials are not 
 
 - `public.dbusa`: DBUSA source records expected by `models/sources.yml`.
 - `public.reonomy`: Reonomy records with the `record` JSONB payload expected by the Reonomy models.
-- `public.match_v1` or `public.match_splink`: candidate-link tables used by the Splink review models when selected.
+- `public.match_v1`: candidate-link tables used by the Splink review models when selected.
 
 Copy `profiles.yml.example` to `~/.dbt/profiles.yml`, set the environment variables shown there, and run `dbt debug` from this directory. Then run the desired models, for example:
 
