@@ -6,7 +6,7 @@
         ]
     )
 }}
-
+z
 WITH src AS (
     SELECT DISTINCT
         record->>'address_line1' AS street_address,

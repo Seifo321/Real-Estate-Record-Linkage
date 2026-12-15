@@ -10,9 +10,9 @@
 with src as (
     select distinct on (street_address, city, state_code, zip_code)
         street_address,
-        city,
-        state_code     as state,
-        zip_code,
+        raw_city,
+        state_code,
+        raw_zip_code,
         longitude,
         latitude
     from {{ ref('stg_dbusa_tenants') }}
@@ -23,9 +23,9 @@ with src as (
 std_a as (
     select
         src.street_address,
-        src.city as raw_city,
-        src.state as state_code,
-        src.zip_code as raw_zip_code,
+        src.raw_city,
+        src.state_code,
+        src.raw_zip_code,
         src.longitude as longitude,
         src.latitude as latitude,
         s.*
@@ -34,7 +34,7 @@ std_a as (
         standardize_address(
             'us_lex', 'us_gaz', 'us_rules',
             src.address,
-            concat(src.city, ', ', src.state, ', ', src.zip_code)
+            concat(src.raw_city, ', ', src.state_code, ', ', src.zip_code)
         ) as s
 )
 
