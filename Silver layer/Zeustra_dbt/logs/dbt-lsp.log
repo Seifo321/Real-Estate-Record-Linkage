@@ -17311,3 +17311,676 @@ Finished 'compile' with 1 error [5ms]
 Finished 'compile' with 1 error [759us]
 16:14:23.267126 [info ]: Cached model count updated: 30 models (accurate)
 16:15:49.859766 [debug]: Ignoring unsupported LSP notification
+==================== 2026-12-15T16:17:16.201516Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-12-15T16:17:16.202645Z | 7e153d61-0b06-4679-9f17-6bb78f54a9dd ====================
+16:17:16.202760 [info ]: Starting dbt LSP server
+16:17:16.202858 [info ]: Connecting to LSP client on port 8000
+16:17:16.211236 [info ]: Successfully connected to LSP client
+16:17:16.211293 [info ]: Creating LSP service...
+16:17:16.215855 [info ]: Creating LSP server...
+16:17:16.215899 [info ]: Starting LSP server...
+16:17:17.640677 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-12-15T16:17:18.509902Z | 197a5830-1778-4663-a27e-96bce885ad13 ====================
+16:17:18.510162 [info ]: Started loading project
+16:17:18.512586 [info ]: Loading ~/.dbt/profiles.yml
+16:17:18.581294 [debug]:    Started loading packages
+16:17:18.599312 [debug]:     Loaded [  0.02s] packages
+16:17:18.602285 [info ]: Finished loading project [  0.09s]
+16:17:18.603307 [info ]: Started parsing (34 nodes)
+16:17:18.778004 [debug]:    Started building model nodes
+16:17:18.778093 [debug]:   Finished [  0.00s] building model nodes
+16:17:18.780660 [debug]:    Started resolving data tests
+16:17:18.780839 [debug]:   Finished [  0.00s] resolving data tests
+16:17:18.784110 [debug]:    Started building model nodes
+16:17:18.784164 [debug]:   Finished [  0.00s] building model nodes
+16:17:18.785743 [debug]:    Started resolving data tests
+16:17:18.785858 [debug]:   Finished [  0.00s] resolving data tests
+16:17:18.820088 [debug]: Finished parsing models/Intermediate/dbusa/schema.yml [  0.04s]
+16:17:18.847312 [debug]: Finished parsing models/sources.yml [  0.03s]
+16:17:18.884066 [debug]: Finished parsing models/splink/schema.yml [  0.04s]
+16:17:19.027816 [debug]: Finished parsing models/staging/reonomy/schema_r.yml [  0.14s]
+16:17:19.104855 [debug]: Finished parsing models/Intermediate/dbusa/address.sql [  0.06s]
+16:17:19.123890 [debug]: Finished parsing models/Intermediate/dbusa/city.sql [  0.02s]
+16:17:19.146113 [debug]: Finished parsing models/Intermediate/dbusa/company.sql [  0.02s]
+16:17:19.192533 [debug]: Finished parsing models/Intermediate/dbusa/property.sql [  0.05s]
+16:17:19.237296 [debug]: Finished parsing models/Intermediate/dbusa/stakeholder.sql [  0.05s]
+16:17:19.256949 [debug]: Finished parsing models/Intermediate/dbusa/state.sql [  0.02s]
+16:17:19.284227 [debug]: Finished parsing models/Intermediate/dbusa/zip_code.sql [  0.03s]
+16:17:19.331952 [debug]: Finished parsing models/splink/dbusa_data.sql [  0.05s]
+16:17:19.350727 [debug]: Finished parsing models/splink/false_negative.sql [  0.02s]
+16:17:19.367902 [debug]: Finished parsing models/splink/false_positive.sql [  0.02s]
+16:17:19.404037 [debug]: Finished parsing models/splink/reonomy_data.sql [  0.04s]
+16:17:19.489401 [debug]: Finished parsing models/splink/true_negative.sql [  0.09s]
+16:17:19.508440 [debug]: Finished parsing models/staging/reonomy/address_r.sql [  0.02s]
+16:17:19.528181 [debug]: Finished parsing models/staging/reonomy/city_r.sql [  0.02s]
+16:17:19.545829 [debug]: Finished parsing models/staging/reonomy/owner/owner.sql [  0.02s]
+16:17:19.567220 [debug]: Finished parsing models/staging/reonomy/owner/owner_address.sql [  0.02s]
+16:17:19.694295 [debug]: Finished parsing models/staging/reonomy/owner/owner_address_junction.sql [  0.13s]
+16:17:19.711722 [debug]: Finished parsing models/staging/reonomy/owner/owner_city.sql [  0.02s]
+16:17:19.745681 [debug]: Finished parsing models/staging/reonomy/owner/owner_zip_code.sql [  0.03s]
+16:17:19.835674 [debug]: Finished parsing models/staging/reonomy/property_r.sql [  0.09s]
+16:17:19.887889 [debug]: Finished parsing models/staging/reonomy/stakeholder_r.sql [  0.05s]
+16:17:19.890539 [debug]: Finished parsing models/staging/reonomy/state_r.sql [  0.00s]
+16:17:19.913676 [debug]: Finished parsing models/staging/reonomy/tenant.sql [  0.02s]
+16:17:19.935311 [debug]: Finished parsing models/staging/reonomy/zip_code_r.sql [  0.02s]
+16:17:19.988037 [debug]: Finished parsing models/staging/std_address/owner_std.sql [  0.05s]
+16:17:20.037639 [debug]: Finished parsing models/staging/std_address/std_r.sql [  0.05s]
+16:17:20.039626 [debug]: Finished parsing models/staging/stg_dbusa_address.sql [  0.00s]
+16:17:20.074195 [debug]: Finished parsing models/staging/stg_dbusa_tenants.sql [  0.03s]
+16:17:20.120924 [debug]: Finished parsing models/staging/stg_reonomy.sql [  0.05s]
+16:17:20.187351 [debug]:    Started building model nodes
+16:17:20.253174 [debug]:   Finished [  0.07s] building model nodes
+16:17:20.255174 [debug]:    Started resolving data tests
+16:17:20.255334 [debug]:   Finished [  0.00s] resolving data tests
+16:17:20.268979 [debug]: Finished parsing models/staging/stg_reonomy_address.sql [  0.15s]
+16:17:20.270083 [debug]:    Started typechecking macros
+16:17:20.916090 [debug]:   Finished [  0.65s] typechecking macros
+16:17:20.917477 [warn ]: [UnusedResourceConfigPath (dbt1097)]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.Zeustra.dbusa
+16:17:20.921011 [info ]: Finished parsing [  2.32s] (34 nodes, 0 skipped, 0 errors)
+16:17:20.934478 [info ]: Cached model count updated: 30 models (estimate)
+16:17:20.934586 [info ]: Cached model count updated: 30 models (accurate)
+16:17:20.934927 [info ]: Started scheduling
+16:17:20.939029 [info ]: Finished scheduling [  0.00s]
+16:17:20.939218 [debug]: Compilation - 2 nodes selected: {"model.Zeustra.stg_dbusa_address", "model.Zeustra.stg_dbusa_tenants"}
+16:17:20.939521 [info ]: Started scheduling
+16:17:20.940436 [info ]: Finished scheduling [  0.00s]
+16:17:20.941879 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "Zeustra", schema: "public", table: "match_v1" }) and interval: None
+16:17:20.942866 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "Zeustra", schema: "public", table: "dbusa" }) and interval: None
+16:17:20.943059 [debug]: Initializing schema store with entry: Frontier(CanonicalFqn { catalog: "Zeustra", schema: "public", table: "reonomy" }) and interval: None
+16:17:20.952712 [info ]: Started building task graph
+16:17:20.953116 [info ]: Finished building task graph [  0.00s]
+16:17:20.976748 [info ]: Started rendering (2 nodes)
+16:17:20.976877 [info ]: Started model public.stg_dbusa_address
+16:17:20.976985 [debug]: Started rendering model public.stg_dbusa_address
+16:17:20.977162 [info ]: Started model public.stg_dbusa_tenants
+16:17:20.977201 [debug]: Started rendering model public.stg_dbusa_tenants
+16:17:21.003564 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_tenants at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_tenants.sql
+16:17:21.016957 [debug]: Finished rendering [  0.04s] model public.stg_dbusa_tenants [success]
+16:17:21.017074 [info ]: Started analyzing (2 nodes)
+16:17:21.017095 [debug]: Started analyzing model public.stg_dbusa_tenants
+16:17:21.017323 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_tenants [success]
+16:17:21.017352 [info ]:  Succeeded model public.stg_dbusa_tenants (view) [2 of 2 in 0.04s]
+16:17:21.026041 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_address at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_address.sql
+16:17:21.026262 [debug]: Finished rendering [  0.05s] model public.stg_dbusa_address [success]
+16:17:21.026304 [info ]: Finished rendering [  0.05s] (2 nodes, 0 skipped, 0 errors)
+16:17:21.026358 [debug]: Started analyzing model public.stg_dbusa_address
+16:17:21.026474 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_address [success]
+16:17:21.026510 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+16:17:21.026531 [info ]:  Succeeded model public.stg_dbusa_address (table) [1 of 2 in 0.05s]
+16:17:21.038013 [info ]: Started scheduling
+16:17:21.038254 [info ]: Finished scheduling [  0.00s]
+16:17:21.038763 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' with 1 warning for target 'dev' [2.5s]
+Processed: 2 models
+Summary: 2 total | 2 success
+16:17:21.039036 [info ]: Cached model count updated: 30 models (accurate)
+==================== 2026-12-15T16:17:26.138062Z | c5af93b4-1738-4e56-9a95-cac51951dbd0 ====================
+16:17:26.138191 [info ]: Started loading project
+16:17:26.139616 [info ]: Loading ~/.dbt/profiles.yml
+16:17:26.158489 [info ]: Finished loading project [  0.02s]
+16:17:26.258406 [info ]: Cached model count updated: 30 models (estimate)
+16:17:26.258452 [info ]: Cached model count updated: 30 models (accurate)
+16:17:26.258606 [info ]: Started scheduling
+16:17:26.259901 [info ]: Finished scheduling [  0.00s]
+16:17:26.259980 [debug]: Compilation - 30 nodes selected: {"model.Zeustra.address", "model.Zeustra.address_r", "model.Zeustra.city", "model.Zeustra.city_r", "model.Zeustra.company", "model.Zeustra.dbusa_data", "model.Zeustra.false_negative", "model.Zeustra.false_positive", "model.Zeustra.owner", "model.Zeustra.owner_address", "model.Zeustra.owner_address_junction", "model.Zeustra.owner_city", "model.Zeustra.owner_std", "model.Zeustra.owner_zip_code", "model.Zeustra.property", "model.Zeustra.property_r", "model.Zeustra.reonomy_data", "model.Zeustra.stakeholder", "model.Zeustra.stakeholder_r", "model.Zeustra.state", "model.Zeustra.state_r", "model.Zeustra.std_r", "model.Zeustra.stg_dbusa_address", "model.Zeustra.stg_dbusa_tenants", "model.Zeustra.stg_reonomy", "model.Zeustra.stg_reonomy_address", "model.Zeustra.tenant", "model.Zeustra.true_negative", "model.Zeustra.zip_code", "model.Zeustra.zip_code_r"}
+16:17:26.304878 [info ]: Started building task graph
+16:17:26.305647 [info ]: Finished building task graph [  0.00s]
+16:17:26.322840 [info ]: Started rendering (30 nodes)
+16:17:26.322923 [info ]: Started model public.true_negative
+16:17:26.322953 [debug]: Started rendering model public.true_negative
+16:17:26.323047 [info ]: Started model public.stg_reonomy_address
+16:17:26.323125 [debug]: Started rendering model public.stg_reonomy_address
+16:17:26.330648 [info ]: Started model public.stg_reonomy
+16:17:26.330959 [debug]: Started rendering model public.stg_reonomy
+16:17:26.332927 [info ]: Started model public.stakeholder_r
+16:17:26.334000 [debug]: Started rendering model public.stakeholder_r
+16:17:26.334145 [info ]: Started model public.tenant
+16:17:26.334610 [debug]: Started rendering model public.tenant
+16:17:26.334692 [info ]: Started model public.stakeholder
+16:17:26.334729 [debug]: Started rendering model public.stakeholder
+16:17:26.334795 [info ]: Started model public.reonomy_data
+16:17:26.334933 [debug]: Started rendering model public.reonomy_data
+16:17:26.335136 [info ]: Started model public.property_r
+16:17:26.335218 [debug]: Started rendering model public.property_r
+16:17:26.335303 [info ]: Started model public.property
+16:17:26.335758 [debug]: Started rendering model public.property
+16:17:26.335867 [info ]: Started model public.owner_address_junction
+16:17:26.335937 [debug]: Started rendering model public.owner_address_junction
+16:17:26.336016 [info ]: Started model public.owner_address
+16:17:26.336080 [debug]: Started rendering model public.owner_address
+16:17:26.336155 [info ]: Started model public.owner_zip_code
+16:17:26.336223 [debug]: Started rendering model public.owner_zip_code
+16:17:26.336301 [info ]: Started model public.owner_std
+16:17:26.336367 [debug]: Started rendering model public.owner_std
+16:17:26.336440 [info ]: Started model public.owner_city
+16:17:26.336576 [debug]: Started rendering model public.owner_city
+16:17:26.336657 [info ]: Started model public.owner
+16:17:26.336731 [debug]: Started rendering model public.owner
+16:17:26.336852 [info ]: Started model public.false_positive
+16:17:26.336947 [debug]: Started rendering model public.false_positive
+16:17:26.337041 [info ]: Started model public.false_negative
+16:17:26.337110 [debug]: Started rendering model public.false_negative
+16:17:26.337210 [info ]: Started model public.dbusa_data
+16:17:26.337283 [debug]: Started rendering model public.dbusa_data
+16:17:26.337360 [info ]: Started model public.company
+16:17:26.337425 [debug]: Started rendering model public.company
+16:17:26.337506 [info ]: Started model public.address_r
+16:17:26.337573 [debug]: Started rendering model public.address_r
+16:17:26.337647 [info ]: Started model public.zip_code_r
+16:17:26.337717 [debug]: Started rendering model public.zip_code_r
+16:17:26.337792 [info ]: Started model public.std_r
+16:17:26.337858 [debug]: Started rendering model public.std_r
+16:17:26.337997 [info ]: Started model public.city_r
+16:17:26.338073 [debug]: Started rendering model public.city_r
+16:17:26.338155 [info ]: Started model public.state_r
+16:17:26.338226 [debug]: Started rendering model public.state_r
+16:17:26.338266 [info ]: Started model public.address
+16:17:26.338288 [debug]: Started rendering model public.address
+16:17:26.338329 [info ]: Started model public.zip_code
+16:17:26.338394 [debug]: Started rendering model public.zip_code
+16:17:26.341662 [info ]: Started model public.city
+16:17:26.341699 [debug]: Started rendering model public.city
+16:17:26.341733 [info ]: Started model public.state
+16:17:26.341759 [debug]: Started rendering model public.state
+16:17:26.341791 [info ]: Started model public.stg_dbusa_address
+16:17:26.341822 [debug]: Started rendering model public.stg_dbusa_address
+16:17:26.341862 [info ]: Started model public.stg_dbusa_tenants
+16:17:26.341890 [debug]: Started rendering model public.stg_dbusa_tenants
+16:17:26.349494 [debug]: Compiled SQL for node model.Zeustra.true_negative at target\.lsp\compiled\Zeustra\models\splink\true_negative.sql
+16:17:26.352126 [debug]: Compiled SQL for node model.Zeustra.stg_reonomy_address at target\.lsp\compiled\Zeustra\models\staging\stg_reonomy_address.sql
+16:17:26.357167 [debug]: Compiled SQL for node model.Zeustra.stg_reonomy at target\.lsp\compiled\Zeustra\models\staging\stg_reonomy.sql
+16:17:26.374039 [debug]: Compiled SQL for node model.Zeustra.stakeholder_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\stakeholder_r.sql
+16:17:26.377207 [debug]: Compiled SQL for node model.Zeustra.tenant at target\.lsp\compiled\Zeustra\models\staging\reonomy\tenant.sql
+16:17:26.380081 [debug]: Compiled SQL for node model.Zeustra.stakeholder at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\stakeholder.sql
+16:17:26.421545 [debug]: Compiled SQL for node model.Zeustra.reonomy_data at target\.lsp\compiled\Zeustra\models\splink\reonomy_data.sql
+16:17:26.431962 [debug]: Compiled SQL for node model.Zeustra.property_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\property_r.sql
+16:17:26.434371 [debug]: Compiled SQL for node model.Zeustra.property at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\property.sql
+16:17:26.441257 [debug]: Compiled SQL for node model.Zeustra.owner_address_junction at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_address_junction.sql
+16:17:26.444705 [debug]: Compiled SQL for node model.Zeustra.owner_address at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_address.sql
+16:17:26.473018 [debug]: Finished rendering [  0.15s] model public.true_negative [success]
+16:17:26.473091 [info ]: Started analyzing (30 nodes)
+16:17:26.473113 [debug]: Started analyzing model public.true_negative
+16:17:26.473258 [debug]: Finished analyzing [  0.00s] model public.true_negative [success]
+16:17:26.473286 [info ]:  Succeeded model public.true_negative (table) [1 of 30 in 0.15s]
+16:17:26.473342 [debug]: Started analyzing model public.stakeholder_r
+16:17:26.473415 [debug]: Finished analyzing [  0.00s] model public.stakeholder_r [success]
+16:17:26.473438 [info ]:  Succeeded model public.stakeholder_r (table) [4 of 30 in 0.14s]
+16:17:26.473504 [debug]: Finished rendering [  0.14s] model public.tenant [success]
+16:17:26.473532 [debug]: Started analyzing model public.tenant
+16:17:26.473587 [debug]: Started analyzing model public.reonomy_data
+16:17:26.473692 [debug]: Finished rendering [  0.14s] model public.stakeholder [success]
+16:17:26.473723 [debug]: Started analyzing model public.stakeholder
+16:17:26.473769 [debug]: Finished rendering [  0.14s] model public.reonomy_data [success]
+16:17:26.473846 [debug]: Finished analyzing [  0.00s] model public.tenant [success]
+16:17:26.473868 [info ]:  Succeeded model public.tenant (table) [5 of 30 in 0.14s]
+16:17:26.473943 [debug]: Finished analyzing [  0.00s] model public.reonomy_data [success]
+16:17:26.473964 [info ]:  Succeeded model public.reonomy_data (table) [7 of 30 in 0.14s]
+16:17:26.474018 [debug]: Finished rendering [  0.14s] model public.property_r [success]
+16:17:26.474047 [debug]: Started analyzing model public.property_r
+16:17:26.474114 [debug]: Finished analyzing [  0.00s] model public.stakeholder [success]
+16:17:26.474136 [info ]:  Succeeded model public.stakeholder (table) [6 of 30 in 0.14s]
+16:17:26.474208 [debug]: Finished analyzing [  0.00s] model public.property_r [success]
+16:17:26.474229 [info ]:  Succeeded model public.property_r (table) [8 of 30 in 0.14s]
+16:17:26.474267 [debug]: Finished rendering [  0.15s] model public.stg_reonomy_address [success]
+16:17:26.474292 [debug]: Started analyzing model public.stg_reonomy_address
+16:17:26.474359 [debug]: Finished analyzing [  0.00s] model public.stg_reonomy_address [success]
+16:17:26.474378 [info ]:  Succeeded model public.stg_reonomy_address (table) [2 of 30 in 0.15s]
+16:17:26.474423 [debug]: Finished rendering [  0.14s] model public.property [success]
+16:17:26.474445 [debug]: Started analyzing model public.property
+16:17:26.474485 [debug]: Started analyzing model public.owner_address_junction
+16:17:26.474526 [debug]: Finished rendering [  0.14s] model public.owner_address_junction [success]
+16:17:26.474594 [debug]: Finished analyzing [  0.00s] model public.property [success]
+16:17:26.474613 [info ]:  Succeeded model public.property (table) [9 of 30 in 0.14s]
+16:17:26.474717 [debug]: Finished analyzing [  0.00s] model public.owner_address_junction [success]
+16:17:26.474741 [info ]:  Succeeded model public.owner_address_junction (table) [10 of 30 in 0.14s]
+16:17:26.474807 [debug]: Finished rendering [  0.14s] model public.owner_address [success]
+16:17:26.474836 [debug]: Started analyzing model public.owner_address
+16:17:26.474901 [debug]: Finished analyzing [  0.00s] model public.owner_address [success]
+16:17:26.474922 [info ]:  Succeeded model public.owner_address (table) [11 of 30 in 0.14s]
+16:17:26.474999 [debug]: Started thread pool wait
+16:17:26.475034 [debug]: Started thread pool wait
+16:17:26.475046 [debug]: Started thread pool wait
+16:17:26.475056 [debug]: Started thread pool wait
+16:17:26.475068 [debug]: Started thread pool wait
+16:17:26.475078 [debug]: Started thread pool wait
+16:17:26.475089 [debug]: Started thread pool wait
+16:17:26.475100 [debug]: Started thread pool wait
+16:17:26.475165 [debug]: Started analyzing model public.stg_reonomy
+16:17:26.475232 [debug]: Finished rendering [  0.14s] model public.stg_reonomy [success]
+16:17:26.475307 [debug]: Finished analyzing [  0.00s] model public.stg_reonomy [success]
+16:17:26.475331 [info ]:  Succeeded model public.stg_reonomy (table) [3 of 30 in 0.14s]
+16:17:26.475376 [debug]: Finished rendering [  0.14s] model public.stakeholder_r [success]
+16:17:26.475397 [debug]: Started thread pool wait
+16:17:26.475412 [debug]: Started thread pool wait
+16:17:26.475425 [debug]: Started thread pool wait
+16:17:26.475585 [debug]: Started thread pool wait
+16:17:26.475624 [debug]: Started thread pool wait
+16:17:26.475638 [debug]: Started thread pool wait
+16:17:26.475636 [debug]: Started thread pool wait
+16:17:26.475650 [debug]: Started thread pool wait
+16:17:26.475662 [debug]: Started thread pool wait
+16:17:26.476188 [debug]: Started thread pool wait
+16:17:26.488619 [debug]: Compiled SQL for node model.Zeustra.owner_zip_code at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_zip_code.sql
+16:17:26.489211 [debug]: Finished rendering [  0.15s] model public.owner_zip_code [success]
+16:17:26.489302 [debug]: Started analyzing model public.owner_zip_code
+16:17:26.489406 [debug]: Finished analyzing [  0.00s] model public.owner_zip_code [success]
+16:17:26.489434 [info ]:  Succeeded model public.owner_zip_code (table) [12 of 30 in 0.15s]
+16:17:26.489594 [debug]: Finished thread pool wait [  0.01s]
+16:17:26.508307 [debug]: Compiled SQL for node model.Zeustra.owner_std at target\.lsp\compiled\Zeustra\models\staging\std_address\owner_std.sql
+16:17:26.508846 [debug]: Finished rendering [  0.16s] model public.owner_std [success]
+16:17:26.508911 [debug]: Started analyzing model public.owner_std
+16:17:26.509000 [debug]: Finished analyzing [  0.00s] model public.owner_std [success]
+16:17:26.509029 [info ]:  Succeeded model public.owner_std (table) [13 of 30 in 0.16s]
+16:17:26.509162 [debug]: Finished thread pool wait [  0.03s]
+16:17:26.549089 [debug]: Compiled SQL for node model.Zeustra.owner_city at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_city.sql
+16:17:26.550080 [debug]: Finished rendering [  0.18s] model public.owner_city [success]
+16:17:26.550158 [debug]: Started analyzing model public.owner_city
+16:17:26.550211 [debug]: Finished thread pool wait [  0.08s]
+16:17:26.550290 [debug]: Finished analyzing [  0.00s] model public.owner_city [success]
+16:17:26.550329 [info ]:  Succeeded model public.owner_city (table) [14 of 30 in 0.18s]
+16:17:26.553867 [debug]: Compiled SQL for node model.Zeustra.owner at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner.sql
+16:17:26.554202 [debug]: Finished rendering [  0.14s] model public.owner [success]
+16:17:26.554279 [debug]: Started analyzing model public.owner
+16:17:26.554405 [debug]: Finished analyzing [  0.00s] model public.owner [success]
+16:17:26.554444 [info ]:  Succeeded model public.owner (table) [15 of 30 in 0.14s]
+16:17:26.554531 [debug]: Finished thread pool wait [  0.08s]
+16:17:26.557353 [debug]: Compiled SQL for node model.Zeustra.false_positive at target\.lsp\compiled\Zeustra\models\splink\false_positive.sql
+16:17:26.557567 [debug]: Finished thread pool wait [  0.08s]
+16:17:26.557642 [debug]: Finished rendering [  0.14s] model public.false_positive [success]
+16:17:26.557722 [debug]: Started analyzing model public.false_positive
+16:17:26.557826 [debug]: Finished analyzing [  0.00s] model public.false_positive [success]
+16:17:26.557867 [info ]:  Succeeded model public.false_positive (table) [16 of 30 in 0.14s]
+16:17:26.561467 [debug]: Compiled SQL for node model.Zeustra.false_negative at target\.lsp\compiled\Zeustra\models\splink\false_negative.sql
+16:17:26.561634 [debug]: Finished thread pool wait [  0.09s]
+16:17:26.570894 [debug]: Compiled SQL for node model.Zeustra.dbusa_data at target\.lsp\compiled\Zeustra\models\splink\dbusa_data.sql
+16:17:26.571042 [debug]: Finished thread pool wait [  0.10s]
+16:17:26.573416 [debug]: Compiled SQL for node model.Zeustra.company at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\company.sql
+16:17:26.573578 [debug]: Finished thread pool wait [  0.10s]
+16:17:26.576187 [debug]: Compiled SQL for node model.Zeustra.address_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\address_r.sql
+16:17:26.576364 [debug]: Finished thread pool wait [  0.10s]
+16:17:26.580323 [debug]: Compiled SQL for node model.Zeustra.zip_code_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\zip_code_r.sql
+16:17:26.580491 [debug]: Finished thread pool wait [  0.11s]
+16:17:26.583054 [debug]: Compiled SQL for node model.Zeustra.std_r at target\.lsp\compiled\Zeustra\models\staging\std_address\std_r.sql
+16:17:26.583191 [debug]: Finished thread pool wait [  0.11s]
+16:17:26.624955 [debug]: Finished rendering [  0.21s] model public.false_negative [success]
+16:17:26.625181 [debug]: Started analyzing model public.false_negative
+16:17:26.625245 [debug]: Finished rendering [  0.20s] model public.dbusa_data [success]
+16:17:26.625285 [debug]: Started analyzing model public.dbusa_data
+16:17:26.625328 [debug]: Finished rendering [  0.19s] model public.address_r [success]
+16:17:26.625361 [debug]: Started analyzing model public.address_r
+16:17:26.625397 [debug]: Finished rendering [  0.19s] model public.company [success]
+16:17:26.625424 [debug]: Started analyzing model public.company
+16:17:26.625457 [debug]: Finished rendering [  0.19s] model public.zip_code_r [success]
+16:17:26.625489 [debug]: Started analyzing model public.zip_code_r
+16:17:26.625524 [debug]: Finished rendering [  0.18s] model public.std_r [success]
+16:17:26.625553 [debug]: Started analyzing model public.std_r
+16:17:26.625613 [debug]: Finished analyzing [  0.00s] model public.address_r [success]
+16:17:26.625642 [info ]:  Succeeded model public.address_r (table) [20 of 30 in 0.19s]
+16:17:26.625698 [debug]: Finished analyzing [  0.00s] model public.false_negative [success]
+16:17:26.625724 [info ]:  Succeeded model public.false_negative (table) [17 of 30 in 0.20s]
+16:17:26.625772 [debug]: Finished analyzing [  0.00s] model public.dbusa_data [success]
+16:17:26.625797 [info ]:  Succeeded model public.dbusa_data (table) [18 of 30 in 0.20s]
+16:17:26.625852 [debug]: Finished analyzing [  0.00s] model public.zip_code_r [success]
+16:17:26.625877 [info ]:  Succeeded model public.zip_code_r (table) [21 of 30 in 0.19s]
+16:17:26.625970 [debug]: Finished analyzing [  0.00s] model public.std_r [success]
+16:17:26.625999 [info ]:  Succeeded model public.std_r (table) [22 of 30 in 0.18s]
+16:17:26.626113 [debug]: Finished analyzing [  0.00s] model public.company [success]
+16:17:26.626165 [info ]:  Succeeded model public.company (table) [19 of 30 in 0.19s]
+16:17:26.649805 [debug]: Compiled SQL for node model.Zeustra.city_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\city_r.sql
+16:17:26.649976 [debug]: Finished thread pool wait [  0.17s]
+16:17:26.653031 [debug]: Compiled SQL for node model.Zeustra.state_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\state_r.sql
+16:17:26.653173 [debug]: Finished thread pool wait [  0.18s]
+16:17:26.655855 [debug]: Compiled SQL for node model.Zeustra.address at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\address.sql
+16:17:26.656017 [debug]: Finished thread pool wait [  0.18s]
+16:17:26.658571 [debug]: Compiled SQL for node model.Zeustra.zip_code at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\zip_code.sql
+16:17:26.658728 [debug]: Finished thread pool wait [  0.18s]
+16:17:26.662165 [debug]: Compiled SQL for node model.Zeustra.city at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\city.sql
+16:17:26.662373 [debug]: Finished thread pool wait [  0.19s]
+16:17:26.664761 [debug]: Compiled SQL for node model.Zeustra.state at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\state.sql
+16:17:26.664901 [debug]: Finished thread pool wait [  0.19s]
+16:17:26.665680 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_address at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_address.sql
+16:17:26.665736 [debug]: Finished thread pool wait [  0.19s]
+16:17:26.666241 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_tenants at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_tenants.sql
+16:17:26.681570 [debug]: Finished rendering [  0.24s] model public.city_r [success]
+16:17:26.681637 [debug]: Started analyzing model public.city_r
+16:17:26.681891 [debug]: Started analyzing model public.address
+16:17:26.682096 [debug]: Finished rendering [  0.17s] model public.state_r [success]
+16:17:26.682139 [debug]: Started analyzing model public.state_r
+16:17:26.682438 [debug]: Finished rendering [  0.17s] model public.address [success]
+16:17:26.682820 [debug]: Finished analyzing [  0.00s] model public.city_r [success]
+16:17:26.682863 [info ]:  Succeeded model public.city_r (table) [23 of 30 in 0.24s]
+16:17:26.682959 [debug]: Finished analyzing [  0.00s] model public.address [success]
+16:17:26.682982 [info ]:  Succeeded model public.address (table) [25 of 30 in 0.17s]
+16:17:26.683037 [debug]: Finished rendering [  0.16s] model public.zip_code [success]
+16:17:26.683070 [debug]: Started analyzing model public.zip_code
+16:17:26.683140 [debug]: Finished analyzing [  0.00s] model public.state_r [success]
+16:17:26.683160 [info ]:  Succeeded model public.state_r (table) [24 of 30 in 0.17s]
+16:17:26.683231 [debug]: Finished analyzing [  0.00s] model public.zip_code [success]
+16:17:26.683253 [info ]:  Succeeded model public.zip_code (table) [26 of 30 in 0.16s]
+16:17:26.683640 [debug]: Finished rendering [  0.16s] model public.city [success]
+16:17:26.683684 [debug]: Started analyzing model public.city
+16:17:26.684036 [debug]: Finished analyzing [  0.00s] model public.city [success]
+16:17:26.684066 [info ]:  Succeeded model public.city (table) [27 of 30 in 0.16s]
+16:17:26.684127 [debug]: Finished rendering [  0.16s] model public.state [success]
+16:17:26.684160 [debug]: Started analyzing model public.state
+16:17:26.684227 [debug]: Finished analyzing [  0.00s] model public.state [success]
+16:17:26.684249 [info ]:  Succeeded model public.state (table) [28 of 30 in 0.16s]
+16:17:26.684481 [debug]: Started analyzing model public.stg_dbusa_address
+16:17:26.684526 [debug]: Finished rendering [  0.15s] model public.stg_dbusa_address [success]
+16:17:26.684762 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_address [success]
+16:17:26.684791 [info ]:  Succeeded model public.stg_dbusa_address (table) [29 of 30 in 0.15s]
+16:17:26.685125 [debug]: Finished rendering [  0.15s] model public.stg_dbusa_tenants [success]
+16:17:26.685160 [info ]: Finished rendering [  0.36s] (30 nodes, 0 skipped, 0 errors)
+16:17:26.685193 [debug]: Started analyzing model public.stg_dbusa_tenants
+16:17:26.685285 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_tenants [success]
+16:17:26.685307 [info ]: Finished analyzing [  0.21s] (30 nodes, 0 skipped, 0 errors)
+16:17:26.685326 [info ]:  Succeeded model public.stg_dbusa_tenants (view) [30 of 30 in 0.15s]
+16:17:26.695784 [info ]: Started scheduling
+16:17:26.696081 [info ]: Finished scheduling [  0.00s]
+16:17:26.696309 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [558ms]
+Processed: 30 models
+Summary: 30 total | 30 success
+16:17:26.696550 [info ]: Cached model count updated: 30 models (accurate)
+==================== 2026-12-15T16:18:52.741678Z | 5b585fb6-c3f9-490e-8840-3b9a21e26eee ====================
+16:18:52.741914 [info ]: Started loading project
+16:18:52.743887 [info ]: Loading ~/.dbt/profiles.yml
+16:18:52.767596 [info ]: Finished loading project [  0.03s]
+16:18:52.915113 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [173ms]
+16:18:52.915410 [info ]: Cached model count updated: 30 models (accurate)
+==================== 2026-12-15T16:18:54.556511Z | 16252775-c011-435b-9c68-840e907f6239 ====================
+16:18:54.556661 [info ]: Started loading project
+16:18:54.558027 [info ]: Loading ~/.dbt/profiles.yml
+16:18:54.577988 [info ]: Finished loading project [  0.02s]
+16:18:54.635790 [info ]: Cached model count updated: 30 models (estimate)
+16:18:54.635852 [info ]: Cached model count updated: 30 models (accurate)
+16:18:54.636026 [info ]: Started scheduling
+16:18:54.636963 [info ]: Finished scheduling [  0.00s]
+16:18:54.637032 [debug]: Compilation - 30 nodes selected: {"model.Zeustra.address", "model.Zeustra.address_r", "model.Zeustra.city", "model.Zeustra.city_r", "model.Zeustra.company", "model.Zeustra.dbusa_data", "model.Zeustra.false_negative", "model.Zeustra.false_positive", "model.Zeustra.owner", "model.Zeustra.owner_address", "model.Zeustra.owner_address_junction", "model.Zeustra.owner_city", "model.Zeustra.owner_std", "model.Zeustra.owner_zip_code", "model.Zeustra.property", "model.Zeustra.property_r", "model.Zeustra.reonomy_data", "model.Zeustra.stakeholder", "model.Zeustra.stakeholder_r", "model.Zeustra.state", "model.Zeustra.state_r", "model.Zeustra.std_r", "model.Zeustra.stg_dbusa_address", "model.Zeustra.stg_dbusa_tenants", "model.Zeustra.stg_reonomy", "model.Zeustra.stg_reonomy_address", "model.Zeustra.tenant", "model.Zeustra.true_negative", "model.Zeustra.zip_code", "model.Zeustra.zip_code_r"}
+16:18:54.643292 [info ]: Started building task graph
+16:18:54.644112 [info ]: Finished building task graph [  0.00s]
+16:18:54.654533 [info ]: Started rendering (30 nodes)
+16:18:54.654583 [info ]: Started model public.true_negative
+16:18:54.654601 [debug]: Started rendering model public.true_negative
+16:18:54.654660 [info ]: Started model public.stg_reonomy_address
+16:18:54.654671 [debug]: Started rendering model public.stg_reonomy_address
+16:18:54.654693 [info ]: Started model public.stg_reonomy
+16:18:54.654721 [debug]: Started rendering model public.stg_reonomy
+16:18:54.654874 [info ]: Started model public.stakeholder_r
+16:18:54.654920 [debug]: Started rendering model public.stakeholder_r
+16:18:54.654981 [info ]: Started model public.tenant
+16:18:54.655059 [debug]: Started rendering model public.tenant
+16:18:54.655122 [info ]: Started model public.stakeholder
+16:18:54.655177 [debug]: Started rendering model public.stakeholder
+16:18:54.655279 [info ]: Started model public.reonomy_data
+16:18:54.655316 [debug]: Started rendering model public.reonomy_data
+16:18:54.655408 [info ]: Started model public.property_r
+16:18:54.655494 [debug]: Started rendering model public.property_r
+16:18:54.655727 [info ]: Started model public.property
+16:18:54.655774 [debug]: Started rendering model public.property
+16:18:54.655871 [info ]: Started model public.owner_address_junction
+16:18:54.655958 [debug]: Started rendering model public.owner_address_junction
+16:18:54.656078 [info ]: Started model public.owner_address
+16:18:54.656156 [debug]: Started rendering model public.owner_address
+16:18:54.656205 [info ]: Started model public.owner_zip_code
+16:18:54.656242 [debug]: Started rendering model public.owner_zip_code
+16:18:54.656283 [info ]: Started model public.owner_std
+16:18:54.656324 [debug]: Started rendering model public.owner_std
+16:18:54.656367 [info ]: Started model public.owner_city
+16:18:54.656439 [debug]: Started rendering model public.owner_city
+16:18:54.656516 [info ]: Started model public.owner
+16:18:54.656549 [debug]: Started rendering model public.owner
+16:18:54.656599 [info ]: Started model public.false_positive
+16:18:54.656626 [debug]: Started rendering model public.false_positive
+16:18:54.656677 [info ]: Started model public.false_negative
+16:18:54.656711 [debug]: Started rendering model public.false_negative
+16:18:54.656759 [info ]: Started model public.dbusa_data
+16:18:54.656790 [debug]: Started rendering model public.dbusa_data
+16:18:54.656821 [info ]: Started model public.company
+16:18:54.656870 [debug]: Started rendering model public.company
+16:18:54.656970 [info ]: Started model public.address_r
+16:18:54.657008 [debug]: Started rendering model public.address_r
+16:18:54.657059 [info ]: Started model public.zip_code_r
+16:18:54.657092 [debug]: Started rendering model public.zip_code_r
+16:18:54.657138 [info ]: Started model public.std_r
+16:18:54.657172 [debug]: Started rendering model public.std_r
+16:18:54.657213 [info ]: Started model public.city_r
+16:18:54.657234 [debug]: Started rendering model public.city_r
+16:18:54.657279 [info ]: Started model public.state_r
+16:18:54.657314 [debug]: Started rendering model public.state_r
+16:18:54.657376 [info ]: Started model public.address
+16:18:54.657411 [debug]: Started rendering model public.address
+16:18:54.657450 [info ]: Started model public.zip_code
+16:18:54.657484 [debug]: Started rendering model public.zip_code
+16:18:54.657525 [info ]: Started model public.city
+16:18:54.657558 [debug]: Started rendering model public.city
+16:18:54.657600 [info ]: Started model public.state
+16:18:54.657623 [debug]: Started rendering model public.state
+16:18:54.657665 [info ]: Started model public.stg_dbusa_address
+16:18:54.657702 [debug]: Started rendering model public.stg_dbusa_address
+16:18:54.657746 [info ]: Started model public.stg_dbusa_tenants
+16:18:54.657782 [debug]: Started rendering model public.stg_dbusa_tenants
+16:18:54.689448 [debug]: Compiled SQL for node model.Zeustra.true_negative at target\.lsp\compiled\Zeustra\models\splink\true_negative.sql
+16:18:54.689649 [debug]: Finished rendering [  0.04s] model public.true_negative [success]
+16:18:54.689728 [info ]: Started analyzing (30 nodes)
+16:18:54.689760 [debug]: Started analyzing model public.true_negative
+16:18:54.689894 [debug]: Finished analyzing [  0.00s] model public.true_negative [success]
+16:18:54.689932 [info ]:  Succeeded model public.true_negative (table) [1 of 30 in 0.04s]
+16:18:54.715256 [debug]: Started thread pool wait
+16:18:54.715265 [debug]: Started thread pool wait
+16:18:54.715280 [debug]: Started thread pool wait
+16:18:54.715281 [debug]: Started thread pool wait
+16:18:54.715306 [debug]: Started thread pool wait
+16:18:54.715308 [debug]: Started thread pool wait
+16:18:54.715309 [debug]: Started thread pool wait
+16:18:54.715322 [debug]: Started thread pool wait
+16:18:54.715324 [debug]: Started thread pool wait
+16:18:54.715331 [debug]: Started thread pool wait
+16:18:54.715334 [debug]: Started thread pool wait
+16:18:54.715335 [debug]: Started thread pool wait
+16:18:54.715344 [debug]: Started thread pool wait
+16:18:54.715346 [debug]: Started thread pool wait
+16:18:54.715346 [debug]: Started thread pool wait
+16:18:54.715354 [debug]: Started thread pool wait
+16:18:54.715356 [debug]: Started thread pool wait
+16:18:54.715365 [debug]: Started thread pool wait
+16:18:54.715367 [debug]: Started thread pool wait
+16:18:54.715363 [debug]: Started thread pool wait
+16:18:54.715375 [debug]: Started thread pool wait
+16:18:54.715376 [debug]: Started thread pool wait
+16:18:54.715378 [debug]: Started thread pool wait
+16:18:54.715385 [debug]: Started thread pool wait
+16:18:54.715386 [debug]: Started thread pool wait
+16:18:54.715399 [debug]: Started thread pool wait
+16:18:54.715399 [debug]: Started thread pool wait
+16:18:54.715399 [debug]: Started thread pool wait
+16:18:54.744522 [debug]: Compiled SQL for node model.Zeustra.stg_reonomy_address at target\.lsp\compiled\Zeustra\models\staging\stg_reonomy_address.sql
+16:18:54.744616 [debug]: Finished thread pool wait [  0.03s]
+16:18:54.744712 [debug]: Finished rendering [  0.09s] model public.stg_reonomy_address [success]
+16:18:54.744769 [debug]: Started analyzing model public.stg_reonomy_address
+16:18:54.744892 [debug]: Finished analyzing [  0.00s] model public.stg_reonomy_address [success]
+16:18:54.744930 [info ]:  Succeeded model public.stg_reonomy_address (table) [2 of 30 in 0.09s]
+16:18:54.821488 [debug]: Compiled SQL for node model.Zeustra.stg_reonomy at target\.lsp\compiled\Zeustra\models\staging\stg_reonomy.sql
+16:18:54.821585 [debug]: Finished thread pool wait [  0.11s]
+16:18:54.821672 [debug]: Finished rendering [  0.14s] model public.stg_reonomy [success]
+16:18:54.821736 [debug]: Started analyzing model public.stg_reonomy
+16:18:54.821857 [debug]: Finished analyzing [  0.00s] model public.stg_reonomy [success]
+16:18:54.821895 [info ]:  Succeeded model public.stg_reonomy (table) [3 of 30 in 0.14s]
+16:18:54.865587 [debug]: Compiled SQL for node model.Zeustra.stakeholder_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\stakeholder_r.sql
+16:18:54.865683 [debug]: Finished thread pool wait [  0.15s]
+16:18:54.865774 [debug]: Finished rendering [  0.10s] model public.stakeholder_r [success]
+16:18:54.865842 [debug]: Started analyzing model public.stakeholder_r
+16:18:54.865965 [debug]: Finished analyzing [  0.00s] model public.stakeholder_r [success]
+16:18:54.866004 [info ]:  Succeeded model public.stakeholder_r (table) [4 of 30 in 0.10s]
+16:18:54.943906 [debug]: Compiled SQL for node model.Zeustra.tenant at target\.lsp\compiled\Zeustra\models\staging\reonomy\tenant.sql
+16:18:54.943989 [debug]: Finished thread pool wait [  0.23s]
+16:18:54.944181 [debug]: Started analyzing model public.tenant
+16:18:54.944300 [debug]: Finished analyzing [  0.00s] model public.tenant [success]
+16:18:54.944337 [info ]:  Succeeded model public.tenant (table) [5 of 30 in 0.14s]
+16:18:54.946010 [debug]: Finished rendering [  0.14s] model public.tenant [success]
+16:18:55.030582 [debug]: Compiled SQL for node model.Zeustra.stakeholder at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\stakeholder.sql
+16:18:55.030714 [debug]: Finished thread pool wait [  0.32s]
+16:18:55.030812 [debug]: Finished rendering [  0.15s] model public.stakeholder [success]
+16:18:55.030878 [debug]: Started analyzing model public.stakeholder
+16:18:55.030992 [debug]: Finished analyzing [  0.00s] model public.stakeholder [success]
+16:18:55.031025 [info ]:  Succeeded model public.stakeholder (table) [6 of 30 in 0.15s]
+16:18:55.096629 [debug]: Compiled SQL for node model.Zeustra.reonomy_data at target\.lsp\compiled\Zeustra\models\splink\reonomy_data.sql
+16:18:55.096719 [debug]: Finished thread pool wait [  0.38s]
+16:18:55.097083 [debug]: Started analyzing model public.reonomy_data
+16:18:55.097245 [debug]: Finished analyzing [  0.00s] model public.reonomy_data [success]
+16:18:55.097258 [debug]: Finished rendering [  0.13s] model public.reonomy_data [success]
+16:18:55.097294 [info ]:  Succeeded model public.reonomy_data (table) [7 of 30 in 0.13s]
+16:18:55.228577 [debug]: Compiled SQL for node model.Zeustra.property_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\property_r.sql
+16:18:55.228694 [debug]: Finished thread pool wait [  0.51s]
+16:18:55.228773 [debug]: Finished rendering [  0.19s] model public.property_r [success]
+16:18:55.228837 [debug]: Started analyzing model public.property_r
+16:18:55.228948 [debug]: Finished analyzing [  0.00s] model public.property_r [success]
+16:18:55.228984 [info ]:  Succeeded model public.property_r (table) [8 of 30 in 0.19s]
+16:18:55.294527 [debug]: Compiled SQL for node model.Zeustra.property at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\property.sql
+16:18:55.294617 [debug]: Finished thread pool wait [  0.58s]
+16:18:55.294732 [debug]: Finished rendering [  0.13s] model public.property [success]
+16:18:55.294796 [debug]: Started analyzing model public.property
+16:18:55.294917 [debug]: Finished analyzing [  0.00s] model public.property [success]
+16:18:55.294957 [info ]:  Succeeded model public.property (table) [9 of 30 in 0.12s]
+16:18:55.338599 [debug]: Compiled SQL for node model.Zeustra.owner_address_junction at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_address_junction.sql
+16:18:55.338674 [debug]: Finished thread pool wait [  0.62s]
+16:18:55.339425 [debug]: Finished rendering [  0.10s] model public.owner_address_junction [success]
+16:18:55.339523 [debug]: Started analyzing model public.owner_address_junction
+16:18:55.339677 [debug]: Finished analyzing [  0.00s] model public.owner_address_junction [success]
+16:18:55.339707 [info ]:  Succeeded model public.owner_address_junction (table) [10 of 30 in 0.10s]
+16:18:55.404578 [debug]: Compiled SQL for node model.Zeustra.owner_address at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_address.sql
+16:18:55.404661 [debug]: Finished thread pool wait [  0.69s]
+16:18:55.404740 [debug]: Finished rendering [  0.13s] model public.owner_address [success]
+16:18:55.404789 [debug]: Started analyzing model public.owner_address
+16:18:55.404890 [debug]: Finished analyzing [  0.00s] model public.owner_address [success]
+16:18:55.404919 [info ]:  Succeeded model public.owner_address (table) [11 of 30 in 0.12s]
+16:18:55.448888 [debug]: Compiled SQL for node model.Zeustra.owner_zip_code at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_zip_code.sql
+16:18:55.448973 [debug]: Finished thread pool wait [  0.73s]
+16:18:55.449082 [debug]: Finished rendering [  0.10s] model public.owner_zip_code [success]
+16:18:55.449143 [debug]: Started analyzing model public.owner_zip_code
+16:18:55.449261 [debug]: Finished analyzing [  0.00s] model public.owner_zip_code [success]
+16:18:55.449303 [info ]:  Succeeded model public.owner_zip_code (table) [12 of 30 in 0.10s]
+16:18:55.547677 [debug]: Compiled SQL for node model.Zeustra.owner_std at target\.lsp\compiled\Zeustra\models\staging\std_address\owner_std.sql
+16:18:55.547778 [debug]: Finished thread pool wait [  0.83s]
+16:18:55.547868 [debug]: Finished rendering [  0.16s] model public.owner_std [success]
+16:18:55.547927 [debug]: Started analyzing model public.owner_std
+16:18:55.548042 [debug]: Finished analyzing [  0.00s] model public.owner_std [success]
+16:18:55.548079 [info ]:  Succeeded model public.owner_std (table) [13 of 30 in 0.16s]
+16:18:55.569705 [debug]: Compiled SQL for node model.Zeustra.owner_city at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner_city.sql
+16:18:55.569791 [debug]: Finished thread pool wait [  0.85s]
+16:18:55.569876 [debug]: Finished rendering [  0.08s] model public.owner_city [success]
+16:18:55.569938 [debug]: Started analyzing model public.owner_city
+16:18:55.570060 [debug]: Finished analyzing [  0.00s] model public.owner_city [success]
+16:18:55.570102 [info ]:  Succeeded model public.owner_city (table) [14 of 30 in 0.08s]
+16:18:55.635683 [debug]: Compiled SQL for node model.Zeustra.owner at target\.lsp\compiled\Zeustra\models\staging\reonomy\owner\owner.sql
+16:18:55.635768 [debug]: Finished thread pool wait [  0.92s]
+16:18:55.635863 [debug]: Finished rendering [  0.13s] model public.owner [success]
+16:18:55.635939 [debug]: Started analyzing model public.owner
+16:18:55.636056 [debug]: Finished analyzing [  0.00s] model public.owner [success]
+16:18:55.636094 [info ]:  Succeeded model public.owner (table) [15 of 30 in 0.12s]
+16:18:55.745698 [debug]: Compiled SQL for node model.Zeustra.false_positive at target\.lsp\compiled\Zeustra\models\splink\false_positive.sql
+16:18:55.745782 [debug]: Finished thread pool wait [  1.03s]
+16:18:55.745880 [debug]: Finished rendering [  0.17s] model public.false_positive [success]
+16:18:55.745945 [debug]: Started analyzing model public.false_positive
+16:18:55.746080 [debug]: Finished analyzing [  0.00s] model public.false_positive [success]
+16:18:55.746118 [info ]:  Succeeded model public.false_positive (table) [16 of 30 in 0.17s]
+16:18:55.811765 [debug]: Compiled SQL for node model.Zeustra.false_negative at target\.lsp\compiled\Zeustra\models\splink\false_negative.sql
+16:18:55.811882 [debug]: Finished thread pool wait [  1.10s]
+16:18:55.811979 [debug]: Started analyzing model public.false_negative
+16:18:55.812365 [debug]: Finished analyzing [  0.00s] model public.false_negative [success]
+16:18:55.812416 [info ]:  Succeeded model public.false_negative (table) [17 of 30 in 0.12s]
+16:18:55.812547 [debug]: Finished rendering [  0.13s] model public.false_negative [success]
+16:18:55.833797 [debug]: Compiled SQL for node model.Zeustra.company at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\company.sql
+16:18:55.833884 [debug]: Finished thread pool wait [  1.12s]
+16:18:55.833980 [debug]: Finished rendering [  0.08s] model public.company [success]
+16:18:55.834039 [debug]: Started analyzing model public.company
+16:18:55.834156 [debug]: Finished analyzing [  0.00s] model public.company [success]
+16:18:55.834191 [info ]:  Succeeded model public.company (table) [19 of 30 in 0.08s]
+16:18:55.846881 [debug]: Compiled SQL for node model.Zeustra.dbusa_data at target\.lsp\compiled\Zeustra\models\splink\dbusa_data.sql
+16:18:55.847037 [debug]: Finished thread pool wait [  1.13s]
+16:18:55.847769 [debug]: Finished rendering [  0.07s] model public.dbusa_data [success]
+16:18:55.847835 [debug]: Started analyzing model public.dbusa_data
+16:18:55.847959 [debug]: Finished analyzing [  0.00s] model public.dbusa_data [success]
+16:18:55.847990 [info ]:  Succeeded model public.dbusa_data (table) [18 of 30 in 0.07s]
+16:18:55.850194 [debug]: Compiled SQL for node model.Zeustra.address_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\address_r.sql
+16:18:55.850274 [debug]: Finished thread pool wait [  1.13s]
+16:18:55.850792 [debug]: Finished rendering [  0.06s] model public.address_r [success]
+16:18:55.850895 [debug]: Started analyzing model public.address_r
+16:18:55.851018 [debug]: Finished analyzing [  0.00s] model public.address_r [success]
+16:18:55.851054 [info ]:  Succeeded model public.address_r (table) [20 of 30 in 0.06s]
+16:18:55.889066 [debug]: Compiled SQL for node model.Zeustra.zip_code_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\zip_code_r.sql
+16:18:55.889153 [debug]: Finished thread pool wait [  1.17s]
+16:18:55.889245 [debug]: Finished rendering [  0.10s] model public.zip_code_r [success]
+16:18:55.889305 [debug]: Started analyzing model public.zip_code_r
+16:18:55.889416 [debug]: Finished analyzing [  0.00s] model public.zip_code_r [success]
+16:18:55.889455 [info ]:  Succeeded model public.zip_code_r (table) [21 of 30 in 0.10s]
+16:18:55.944124 [debug]: Compiled SQL for node model.Zeustra.std_r at target\.lsp\compiled\Zeustra\models\staging\std_address\std_r.sql
+16:18:55.944219 [debug]: Finished thread pool wait [  1.23s]
+16:18:55.944381 [debug]: Finished rendering [  0.11s] model public.std_r [success]
+16:18:55.944447 [debug]: Started analyzing model public.std_r
+16:18:55.944553 [debug]: Finished analyzing [  0.00s] model public.std_r [success]
+16:18:55.944577 [info ]:  Succeeded model public.std_r (table) [22 of 30 in 0.11s]
+16:18:56.076080 [debug]: Compiled SQL for node model.Zeustra.city_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\city_r.sql
+16:18:56.076186 [debug]: Finished thread pool wait [  1.36s]
+16:18:56.076853 [debug]: Finished rendering [  0.19s] model public.city_r [success]
+16:18:56.076934 [debug]: Started analyzing model public.city_r
+16:18:56.077079 [debug]: Finished analyzing [  0.00s] model public.city_r [success]
+16:18:56.077117 [info ]:  Succeeded model public.city_r (table) [23 of 30 in 0.19s]
+16:18:56.098075 [debug]: Compiled SQL for node model.Zeustra.state_r at target\.lsp\compiled\Zeustra\models\staging\reonomy\state_r.sql
+16:18:56.098165 [debug]: Finished thread pool wait [  1.38s]
+16:18:56.098411 [debug]: Finished rendering [  0.08s] model public.state_r [success]
+16:18:56.098479 [debug]: Started analyzing model public.state_r
+16:18:56.098602 [debug]: Finished analyzing [  0.00s] model public.state_r [success]
+16:18:56.098640 [info ]:  Succeeded model public.state_r (table) [24 of 30 in 0.08s]
+16:18:56.120110 [debug]: Compiled SQL for node model.Zeustra.address at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\address.sql
+16:18:56.120213 [debug]: Finished thread pool wait [  1.40s]
+16:18:56.120705 [debug]: Finished rendering [  0.08s] model public.address [success]
+16:18:56.120761 [debug]: Started analyzing model public.address
+16:18:56.120949 [debug]: Finished analyzing [  0.00s] model public.address [success]
+16:18:56.120981 [info ]:  Succeeded model public.address (table) [25 of 30 in 0.08s]
+16:18:56.186166 [debug]: Compiled SQL for node model.Zeustra.zip_code at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\zip_code.sql
+16:18:56.186258 [debug]: Finished thread pool wait [  1.47s]
+16:18:56.186361 [debug]: Finished rendering [  0.12s] model public.zip_code [success]
+16:18:56.186435 [debug]: Started analyzing model public.zip_code
+16:18:56.186617 [debug]: Finished analyzing [  0.00s] model public.zip_code [success]
+16:18:56.186657 [info ]:  Succeeded model public.zip_code (table) [26 of 30 in 0.12s]
+16:18:56.263163 [debug]: Compiled SQL for node model.Zeustra.city at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\city.sql
+16:18:56.263250 [debug]: Finished thread pool wait [  1.55s]
+16:18:56.263352 [debug]: Finished rendering [  0.14s] model public.city [success]
+16:18:56.263424 [debug]: Started analyzing model public.city
+16:18:56.263546 [debug]: Finished analyzing [  0.00s] model public.city [success]
+16:18:56.263581 [info ]:  Succeeded model public.city (table) [27 of 30 in 0.14s]
+16:18:56.296143 [debug]: Compiled SQL for node model.Zeustra.state at target\.lsp\compiled\Zeustra\models\Intermediate\dbusa\state.sql
+16:18:56.296236 [debug]: Finished thread pool wait [  1.58s]
+16:18:56.296410 [debug]: Started analyzing model public.state
+16:18:56.296518 [debug]: Finished analyzing [  0.00s] model public.state [success]
+16:18:56.296554 [info ]:  Succeeded model public.state (table) [28 of 30 in 0.09s]
+16:18:56.296666 [debug]: Finished rendering [  0.09s] model public.state [success]
+16:18:56.368354 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_address at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_address.sql
+16:18:56.368450 [debug]: Finished thread pool wait [  1.65s]
+16:18:56.368553 [debug]: Finished rendering [  0.13s] model public.stg_dbusa_address [success]
+16:18:56.368619 [debug]: Started analyzing model public.stg_dbusa_address
+16:18:56.368743 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_address [success]
+16:18:56.368784 [info ]:  Succeeded model public.stg_dbusa_address (table) [29 of 30 in 0.13s]
+16:18:56.401091 [debug]: Compiled SQL for node model.Zeustra.stg_dbusa_tenants at target\.lsp\compiled\Zeustra\models\staging\stg_dbusa_tenants.sql
+16:18:56.401311 [debug]: Finished rendering [  0.09s] model public.stg_dbusa_tenants [success]
+16:18:56.401360 [info ]: Finished rendering [  1.75s] (30 nodes, 0 skipped, 0 errors)
+16:18:56.401408 [debug]: Started analyzing model public.stg_dbusa_tenants
+16:18:56.401539 [debug]: Finished analyzing [  0.00s] model public.stg_dbusa_tenants [success]
+16:18:56.401585 [info ]: Finished analyzing [  1.71s] (30 nodes, 0 skipped, 0 errors)
+16:18:56.401610 [info ]:  Succeeded model public.stg_dbusa_tenants (view) [30 of 30 in 0.09s]
+16:18:56.409724 [info ]: Started scheduling
+16:18:56.409937 [info ]: Finished scheduling [  0.00s]
+16:18:56.410113 [info ]: 
+==================== Execution Summary =====================
+Finished 'compile' successfully for target 'dev' [1.9s]
+Processed: 30 models
+Summary: 30 total | 30 success
+16:18:56.410724 [info ]: Cached model count updated: 30 models (accurate)
+16:42:02.153628 [debug]: Ignoring unsupported LSP notification
