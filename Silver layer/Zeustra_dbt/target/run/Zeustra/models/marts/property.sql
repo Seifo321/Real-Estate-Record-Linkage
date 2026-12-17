@@ -1,12 +1,14 @@
-{{
-    config(
-        materialized='table',
-        post_hook=[
-            "ALTER TABLE {{ this }} ADD PRIMARY KEY (id)",
-            "ALTER TABLE {{ this }} ADD CONSTRAINT fk_property_address_id FOREIGN KEY (address_id) REFERENCES {{ ref('address') }} (id)"
-        ]
-    )
-}}
+
+  
+    
+
+  create  table "Zeustra"."public"."property__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
 
 
 
@@ -20,4 +22,6 @@ SELECT
         UPPER(coalesce(std.zip_code, trim(std.raw_zip_code))) as zip_code,
         longitude::double precision AS longitude,
         latitude::double precision AS latitude
-FROM {{ ref('stg_dbusa_address') }} std
+FROM "Zeustra"."public"."int_dbusa_address" std
+  );
+  

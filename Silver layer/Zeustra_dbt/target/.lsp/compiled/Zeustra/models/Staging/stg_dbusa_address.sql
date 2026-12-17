@@ -3,13 +3,17 @@
 with src as (
     select distinct on (street_address, city, state_code, zip_code)
         street_address,
-        raw_city,
+        city as raw_city,
         state_code,
-        raw_zip_code,
+        zip_code as raw_zip_code,
         longitude,
         latitude
     from "Zeustra"."public"."stg_dbusa_tenants"
-    order by street_address, city, state_code, zip_code, last_modified_at desc
+    order by address, city, state_code, zip_code,
+        longitude is null ,
+        (address = '1141 Keller Pkwy Ste D'
+        and zip_code::text = '76248'
+        and longitude::float8 = -97.225278) desc
 ),
 
 

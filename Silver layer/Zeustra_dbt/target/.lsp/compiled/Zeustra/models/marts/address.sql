@@ -1,33 +1,26 @@
 
 
 
-with unique_addresses as(
-    SELECT distinct on (md5(concat(address, ', ', city , ', ', state , ', ', zip_code)))
-            md5(concat(address, ', ', city , ', ', state , ', ', zip_code))::uuid as id,
-            address as street_address,
-            concat(address, ', ', city , ', ', state , ', ', zip_code) as full_address,
-            standardize_address(
-                'us_lex', 'us_gaz', 'us_rules',
-                concat(address, ', ', city , ', ', state , ', ', zip_code)
-            ) as s
-    FROM source('public', 'dbusa')
-	order by md5(concat(address, ', ', city , ', ', state , ', ', zip_code)), db_usa_last_update desc
-),
-
-standardized as (
-    select id
-    ,street_address,
-     full_address,
-    concat(
-            (s).building, ' ', (s).house_num, ' ', (s).predir, ' ', (s).qual, ' ', (s).pretype, ' ',
-            (s).name, ' ', (s).suftype, ' ', (s).sufdir, ' ', (s).ruralroute,
-            (s).box, ' ', (s).unit, ' ', (s).extra, ', ', (s).city, ', ', (s).state, ', ', (s).zip
-    ) as standardized_address
-    from unique_addresses
-)
 
 
 
 
-SELECT id,full_address
-from standardized
+SELECT
+	std.address_id AS id,
+	std.street_address AS street_address,
+	s.id AS state_id,
+	c.id AS city_id,
+	z.id AS zip_code_id,
+	std.full_address,
+	std.standardize_address,
+	std.latitude,
+	std.longitude
+from "Zeustra"."public"."int_dbusa_address" std
+join "Zeustra"."public"."state" s
+	on s.abbreviation = std.state_code
+join "Zeustra"."public"."city" c
+	on c.name = coalesce(std.city, upper(trim(std.raw_city)))
+	and c.state_id = s.id
+JOIN "Zeustra"."public"."zip_code" AS z
+	ON z.city_id = c.id
+	AND z.zip_code = coalesce(std.zip_code, std.raw_zip_code)

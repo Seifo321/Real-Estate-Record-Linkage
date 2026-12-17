@@ -1,10 +1,14 @@
-{{config(
-    materialized='table',
-    post_hook=["ALTER TABLE {{ this }} ADD PRIMARY KEY (id)",
-"ALTER TABLE {{ this }} ADD CONSTRAINT fk_state_id FOREIGN KEY (state_id) REFERENCES {{ ref('state') }} (id)",
-"ALTER TABLE {{ this }} ADD CONSTRAINT fk_city_id FOREIGN KEY (city_id) REFERENCES {{ ref('city') }} (id)",
-]
-)}}
+
+  
+    
+
+  create  table "Zeustra"."public"."zip_code__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
 
 
 with zip_codes as (
@@ -12,10 +16,10 @@ with zip_codes as (
         coalesce(std.zip_code, upper(trim(std.raw_zip_code))) as zip_code,
         c.id as city_id,
         s.id as state_id
-    from {{ ref('stg_dbusa_address') }} std
-    join {{ ref('state') }} s
+    from "Zeustra"."public"."int_dbusa_address" std
+    join "Zeustra"."public"."state" s
       on s.abbreviation = std.state_code
-    join {{ ref('city') }} c
+    join "Zeustra"."public"."city" c
       on c.name = coalesce(std.city, upper(trim(std.raw_city)))
       and c.state_id = s.id
 )
@@ -65,3 +69,5 @@ from zip_codes
 -- on c.state_id = s.id
 -- and c.name = d.city
 -- order by d.city
+  );
+  

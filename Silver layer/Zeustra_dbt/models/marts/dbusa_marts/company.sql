@@ -7,7 +7,7 @@ select
 		md5(company_name_clean)::uuid as id,
 		company_name_clean as name
 
-from  {{ref('stg_dbusa_tenants')}}
+from  {{ref('stg_dbusa')}}
 
 
 

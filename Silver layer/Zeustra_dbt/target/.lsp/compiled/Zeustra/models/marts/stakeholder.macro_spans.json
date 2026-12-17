@@ -8,9 +8,9 @@
           "index": 0
         },
         "stop": {
-          "line": 1,
-          "col": 35,
-          "index": 34
+          "line": 8,
+          "col": 3,
+          "index": 347
         }
       },
       "expanded_span": {
@@ -29,52 +29,78 @@
     {
       "macro_span": {
         "start": {
-          "line": 16,
-          "col": 6,
-          "index": 324
+          "line": 26,
+          "col": 10,
+          "index": 771
         },
         "stop": {
-          "line": 16,
-          "col": 37,
-          "index": 355
+          "line": 26,
+          "col": 40,
+          "index": 801
         }
       },
       "expanded_span": {
         "start": {
-          "line": 16,
-          "col": 6,
-          "index": 290
+          "line": 19,
+          "col": 10,
+          "index": 424
         },
         "stop": {
-          "line": 16,
-          "col": 32,
-          "index": 316
+          "line": 19,
+          "col": 48,
+          "index": 462
         }
       }
     },
     {
       "macro_span": {
         "start": {
-          "line": 17,
-          "col": 12,
-          "index": 373
+          "line": 27,
+          "col": 10,
+          "index": 817
         },
         "stop": {
-          "line": 17,
-          "col": 46,
-          "index": 407
+          "line": 27,
+          "col": 30,
+          "index": 837
         }
       },
       "expanded_span": {
         "start": {
-          "line": 17,
-          "col": 12,
-          "index": 334
+          "line": 20,
+          "col": 10,
+          "index": 478
         },
         "stop": {
-          "line": 17,
-          "col": 54,
-          "index": 376
+          "line": 20,
+          "col": 38,
+          "index": 506
+        }
+      }
+    },
+    {
+      "macro_span": {
+        "start": {
+          "line": 29,
+          "col": 10,
+          "index": 893
+        },
+        "stop": {
+          "line": 29,
+          "col": 29,
+          "index": 912
+        }
+      },
+      "expanded_span": {
+        "start": {
+          "line": 22,
+          "col": 10,
+          "index": 562
+        },
+        "stop": {
+          "line": 22,
+          "col": 39,
+          "index": 591
         }
       }
     }

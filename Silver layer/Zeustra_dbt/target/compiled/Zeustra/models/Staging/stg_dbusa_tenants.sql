@@ -1,6 +1,7 @@
-{{ config(materialized='view') }}
+
 
 select
+    dbusa_id
     company_name,
     lower(trim(company_name))                   as company_name_clean,
     company_name_2                              as alternative_name,
@@ -16,6 +17,6 @@ select
     sales_volume::numeric                       as sales_volume,
     sales_volume_description,
     url                                         as website,
-    NULLIF(d.year_established, 'N/A')::integer AS year_founded,
+    NULLIF(year_established, 'N/A')::integer AS year_founded,
     db_usa_last_update::timestamp               as last_modified_at
-from {{ source('public', 'dbusa') }}
+from "Zeustra"."public"."dbusa"

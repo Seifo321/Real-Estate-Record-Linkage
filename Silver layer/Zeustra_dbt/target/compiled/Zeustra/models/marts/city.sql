@@ -1,19 +1,11 @@
-{{
-    config(
-        materialized='table',
-        post_hook=[
-            "ALTER TABLE {{ this }} ADD PRIMARY KEY (id)",
-            "ALTER TABLE {{ this }} ADD CONSTRAINT fk_state_id FOREIGN KEY (state_id) REFERENCES {{ ref('state') }} (id)"
-        ]
-    )
-}}
+
 
 with cities as (
     select
         coalesce(std.city, upper(trim(std.raw_city))) as name,
         s.id as state_id
-    from {{ ref('stg_dbusa_address') }} std
-    join {{ ref('state') }} s
+    from "Zeustra"."public"."int_dbusa_address" std
+    join "Zeustra"."public"."state" s
       on s.abbreviation = std.state_code
 )
 
@@ -37,4 +29,3 @@ from cities
 -- from dbusa
 -- group by 1
 -- order by state_num desc
-
