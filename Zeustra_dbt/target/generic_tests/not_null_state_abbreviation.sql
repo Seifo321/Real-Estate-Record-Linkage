@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="abbreviation", model=get_where_subquery(ref('state'))) }}

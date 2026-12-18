@@ -1,0 +1,1 @@
+{{ test_accepted_values(column_name="gamma_zip_code", model=get_where_subquery(ref('false_positive')), values=[0,1]) }}

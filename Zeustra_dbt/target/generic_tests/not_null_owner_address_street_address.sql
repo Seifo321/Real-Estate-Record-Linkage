@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="street_address", model=get_where_subquery(ref('owner_address'))) }}

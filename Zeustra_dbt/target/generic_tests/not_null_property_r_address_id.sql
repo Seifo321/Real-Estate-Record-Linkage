@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="address_id", model=get_where_subquery(ref('property_r'))) }}

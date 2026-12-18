@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="city_id", field="id", model=get_where_subquery(ref('owner_address')), to=ref('city_r')) }}

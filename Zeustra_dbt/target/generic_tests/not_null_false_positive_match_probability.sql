@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="match_probability", model=get_where_subquery(ref('false_positive'))) }}

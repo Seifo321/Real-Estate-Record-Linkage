@@ -1,0 +1,1 @@
+{{ test_not_null(column_name="city_id", model=get_where_subquery(ref('zip_code_r'))) }}

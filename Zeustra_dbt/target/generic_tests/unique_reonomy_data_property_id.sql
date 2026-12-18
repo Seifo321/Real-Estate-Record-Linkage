@@ -1,0 +1,1 @@
+{{ test_unique(column_name="property_id", model=get_where_subquery(ref('reonomy_data'))) }}

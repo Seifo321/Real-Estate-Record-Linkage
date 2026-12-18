@@ -1,0 +1,1 @@
+{{ test_unique(column_name="name", model=get_where_subquery(ref('state'))) }}

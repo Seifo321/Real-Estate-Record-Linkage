@@ -1,0 +1,1 @@
+{{ test_relationships(column_name="property_id", field="id", model=get_where_subquery(ref('stakeholder')), to=ref('property')) }}
